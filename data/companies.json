@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Ramp",
+    "yc_batch": "W19",
+    "careers_url": "https://boards.greenhouse.io/ramp"
+  },
+  {
+    "id": 2,
+    "name": "Retool",
+    "yc_batch": "W17",
+    "careers_url": "https://boards.greenhouse.io/retool"
+  }
+]
